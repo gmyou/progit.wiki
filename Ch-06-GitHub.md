@@ -29,8 +29,20 @@ $ git commit -a -m 'three seconds is better'
 $ git push origin slow-blink
 ```
 [MD](https://github.com/gmyou/progit/pull/1)
-
-## GitHub 프로젝트 관리하기
+### README
+  * 무슨 프로젝트인지
+  * 설정 설치 방법
+  * 사용법, 실행결과 예제
+  * 라이센스
+  * 기여 방법
+### CONTRIBUTING
+![CONTRIBUTING.md](https://camo.githubusercontent.com/71995d6b0e620a9ef1ded00a04498241c69dd1bf/68747470733a2f2f6769746875622d696d616765732e73332e616d617a6f6e6177732e636f6d2f736b697463682f6973737565732d32303132303931332d3136323533392e6a7067)
+[CONTRIBUTING.md](https://github.com/gmyou/progit/blob/master/CONTRIBUTING.md)
+  * 프로젝트 기여 방법
+  * Pull Request 규칙 : Open시 가이드라인 참고
+### GitHub 프로젝트 관리하기
+#### 기본 브랜치 변경하기
+#### 브랜치 넘기기
 
 ## Organization 관리하기
 
