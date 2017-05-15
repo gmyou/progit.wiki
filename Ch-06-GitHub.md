@@ -42,6 +42,7 @@ $ git push origin slow-blink
   * Pull Request 규칙 : Open시 가이드라인 참고
 ### GitHub 프로젝트 관리하기
 #### 기본 브랜치 변경하기
+![change-branch](https://cloud.githubusercontent.com/assets/4516967/26042816/35793928-3973-11e7-9d9a-95c24824e1c1.PNG)
 #### 브랜치 넘기기
 
 ## Organization 관리하기
