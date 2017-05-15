@@ -29,6 +29,15 @@ $ git commit -a -m 'three seconds is better'
 $ git push origin slow-blink
 ```
 [MD](https://github.com/gmyou/progit/pull/1)
+
+### GitHub 프로젝트 관리하기
+* [멘션](https://github.com/gmyou/progit/pull/1#issuecomment-301374410)
+* Unsubscribe
+![unsubscribe](https://cloud.githubusercontent.com/assets/4516967/26042844/90be5156-3973-11e7-9747-eab8103f3869.PNG)
+#### 브랜치 넘기기
+* 기본 브랜치 변경하기
+![change-branch](https://cloud.githubusercontent.com/assets/4516967/26042816/35793928-3973-11e7-9d9a-95c24824e1c1.PNG)
+
 ### README
   * 무슨 프로젝트인지
   * 설정 설치 방법
@@ -40,16 +49,15 @@ $ git push origin slow-blink
 [CONTRIBUTING.md](https://github.com/gmyou/progit/blob/master/CONTRIBUTING.md)
   * 프로젝트 기여 방법
   * Pull Request 규칙 : Open시 가이드라인 참고
-### GitHub 프로젝트 관리하기
-#### 기본 브랜치 변경하기
-![change-branch](https://cloud.githubusercontent.com/assets/4516967/26042816/35793928-3973-11e7-9d9a-95c24824e1c1.PNG)
-#### 브랜치 넘기기
 
 ## Organization 관리하기
 ### Origaniztion 기초
 [제가 한번 만들어 봤습니다](https://github.com/nb-study/git)
 #### 팀
-
+* 팀원추가
+![team](https://cloud.githubusercontent.com/assets/4516967/26043123/0534608c-3976-11e7-9be1-3710986d5fea.PNG)
+* [팀원권한](https://github.com/organizations/nb-study/settings/member_privileges)
+* [감사 로그](https://github.com/organizations/nb-study/settings/audit-log)
 ## GitHub 스트립팅
-
+ 
 ## 요약
