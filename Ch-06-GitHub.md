@@ -33,6 +33,7 @@ $ git push origin slow-blink
 ### GitHub 프로젝트 관리하기
 * [멘션](https://github.com/gmyou/progit/pull/1#issuecomment-301374410)
 * Unsubscribe
+
 ![unsubscribe](https://cloud.githubusercontent.com/assets/4516967/26042844/90be5156-3973-11e7-9747-eab8103f3869.PNG)
 #### 브랜치 넘기기
 * 기본 브랜치 변경하기
