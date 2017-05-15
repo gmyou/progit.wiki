@@ -45,6 +45,9 @@ $ git push origin slow-blink
 #### 브랜치 넘기기
 
 ## Organization 관리하기
+### Origaniztion 기초
+[제가 한번 만들어 봤습니다](https://github.com/nb-study/git)
+#### 팀
 
 ## GitHub 스트립팅
 
