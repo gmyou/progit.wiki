@@ -58,6 +58,59 @@ $ git push origin slow-blink
 ![team](https://cloud.githubusercontent.com/assets/4516967/26043123/0534608c-3976-11e7-9be1-3710986d5fea.PNG)
 * [팀원권한](https://github.com/organizations/nb-study/settings/member_privileges)
 * [감사 로그](https://github.com/organizations/nb-study/settings/audit-log)
+
 ## GitHub 스트립팅
- 
+[6.5 GitHub - GitHub 스크립팅](https://git-scm.com/book/ko/v2/GitHub-GitHub-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8C%85)
+
+* 다른 서비스와 연동하기
+
+![Webhooks & Services](https://git-scm.com/book/en/v2/images/scripting-01-services.png)
+
+* email 설정
+
+![Add Service & Choose email](https://git-scm.com/book/en/v2/images/scripting-02-email-service.png)
+
+```bash
+require 'sinatra'
+require 'json'
+require 'mail'
+
+post '/payload' do
+  push = JSON.parse(request.body.read) # parse the JSON
+
+  # gather the data we're looking for
+  pusher = push["pusher"]["name"]
+  branch = push["ref"]
+
+  # get a list of all the files touched
+  files = push["commits"].map do |commit|
+    commit['added'] + commit['modified'] + commit['removed']
+  end
+  files = files.flatten.uniq
+
+  # check for our criteria
+  if pusher == 'schacon' &&
+     branch == 'ref/heads/special-branch' &&
+     files.include?('special-file.txt')
+
+    Mail.deliver do
+      from     'tchacon@example.com'
+      to       'tchacon@example.com'
+      subject  'Scott Changed the File'
+      body     "ALARM"
+    end
+  end
+end
+```
+
+![Webhook Debuggin Information](https://git-scm.com/book/en/v2/images/scripting-04-webhook-debug.png)
+### Github API
+#### 기본 사용법
+#### 이슈에 코멘트하기
+#### Pull Request의 상태 변경하기
+#### Octokit
+
 ## 요약
+이제 GitHub 사용자가 됐다. 
+* 계정을 생성하는 방법, 
+* Organization을 만드는 방법, 저장소를 만들고 Push 하는 방법, 다른 사람의 프로젝트에 참여하는 방법, 다른 사람의 참여를 받아들이는 방법을 배웠다. 다음 장에서는 Git의 전지전능한 도구로 복잡한 상황을 헤쳐나가는 방법을 살펴본다. 진정한 Git 고수가 될 수 있을 것이다.
