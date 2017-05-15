@@ -1,7 +1,9 @@
 # GitHub
 
 ## 계정 만들고 설정하기
-### SSH 사용하기
+### [SSH 사용하기](https://help.github.com/articles/connecting-to-github-with-ssh/)
+* global
+* repository별
 ### 아바타
 ### 사용자 이메일 주소
 ### 투팩터 인증
