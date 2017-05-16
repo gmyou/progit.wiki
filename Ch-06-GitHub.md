@@ -6,6 +6,8 @@
 * repository별
 * [이미 다른곳에서 사용중일때 조회하기](https://help.github.com/articles/error-key-already-in-use/)
 
+    * [원격 저장소 바꾸기](http://minsone.github.io/git/github-managing-remotes-changing-a-remotes-url)
+
 > Error: Key already in use
 
 ```bash
