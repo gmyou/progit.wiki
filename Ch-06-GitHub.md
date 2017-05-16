@@ -42,6 +42,7 @@ $ git push origin slow-blink
 ```
 [MD](https://github.com/gmyou/progit/pull/1)
 
+[매뉴얼](https://guides.github.com/features/mastering-markdown/)
 ### GitHub 프로젝트 관리하기
 * [멘션](https://github.com/gmyou/progit/pull/1#issuecomment-301374410)
 * Unsubscribe
