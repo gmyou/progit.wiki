@@ -4,6 +4,10 @@
 ### [SSH 사용하기](https://help.github.com/articles/connecting-to-github-with-ssh/)
 * global
 * repository별
+```bash
+gmyou@gmyou-PC:~/workspace/javascript$ ssh -T -ai ~/.ssh/id_rsa git@github.com
+Hi gmyou/socketio! You've successfully authenticated, but GitHub does not provide shell access.
+```
 ### 아바타
 ### 사용자 이메일 주소
 ### 투팩터 인증
