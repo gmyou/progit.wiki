@@ -4,7 +4,7 @@
 ### [SSH 사용하기](https://help.github.com/articles/connecting-to-github-with-ssh/)
 * global
 * repository별
-* 이미 다른곳에서 사용중일때 조회하기
+* [이미 다른곳에서 사용중일때 조회하기](https://help.github.com/articles/error-key-already-in-use/)
 
 > Error: Key already in use
 
