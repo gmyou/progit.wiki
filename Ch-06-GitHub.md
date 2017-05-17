@@ -51,7 +51,7 @@ $ git push origin slow-blink
 #### 브랜치 넘기기
 * 기본 브랜치 변경하기
 ![change-branch](https://cloud.githubusercontent.com/assets/4516967/26042816/35793928-3973-11e7-9d9a-95c24824e1c1.PNG)
-* 프로젝트 소유자를 다른 사용자나 Organization으로 변경할 수 있다. 저장소 설정 페이지의 <code>Options</code>탭을 보면 페이지 아래쪽에 <code>Transfer ownership</code> 항목이 있다. 여기 있는 <code>Transfer</code> 버튼으로 프로젝트를 넘길 수 있다.
+* 프로젝트 소유자를 다른 사용자나 Organization으로 변경할 수 있다. 저장소 설정 페이지의 **Options**탭을 보면 페이지 아래쪽에 <code>Transfer ownership</code> 항목이 있다. 여기 있는 <code>Transfer</code> 버튼으로 프로젝트를 넘길 수 있다.
 ![Transfer repository](https://cloud.githubusercontent.com/assets/4516967/26081757/586a1c9c-3a07-11e7-8266-20e93c8036c0.png)
 [설정하기 > Danger Zone](https://github.com/nb-study/git/settings)
 ### README
@@ -119,7 +119,7 @@ post '/payload' do
 end
 ```
 
-![Webhook Debuggin Information](https://git-scm.com/book/en/v2/images/scripting-04-webhook-debug.png)
+![Webhook Debugging Information](https://git-scm.com/book/en/v2/images/scripting-04-webhook-debug.png)
 ### Github API
 #### 기본 사용법
 #### 이슈에 코멘트하기
