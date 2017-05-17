@@ -2,8 +2,8 @@
 
 ## 계정 만들고 설정하기
 ### [SSH 사용하기](https://help.github.com/articles/connecting-to-github-with-ssh/)
-* global
-* repository별
+* [global](https://github.com/settings/keys)
+* [repository별](https://github.com/gmyou/progit/settings/keys)
 * [이미 다른곳에서 사용중일때 조회하기](https://help.github.com/articles/error-key-already-in-use/)
 
     * [원격 저장소 바꾸기](http://minsone.github.io/git/github-managing-remotes-changing-a-remotes-url)
