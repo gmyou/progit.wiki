@@ -12,7 +12,10 @@ git clone --recursive [주소]
  - [서브모듈](https://github.com/gmyou/progit)
 
 ## 서브모듈 포함한 프로젝트 Clone
-
+```bash
+git submodule init
+git submodule update
+```
 
 ## 서브모듈 포함한 프로젝트 작업
 ### 서브모듈 업데이트하기
