@@ -1,12 +1,15 @@
 # 7.11 서브모듈
 
 ## 서브모듈 시작하기
-https://github.com/gmyou/progit/issues/4#issue-229259443
 
-## 서브모듈 포함한 프로젝트 Clone
+* https://github.com/gmyou/progit/issues/4#issue-229259443
+* 초기화 & 업데이트
 ```bash
 git clone --recursive [주소]
 ```
+
+## 서브모듈 포함한 프로젝트 Clone
+
 
 ## 서브모듈 포함한 프로젝트 작업
 
