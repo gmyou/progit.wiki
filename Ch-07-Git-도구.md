@@ -12,14 +12,15 @@ git clone --recursive [주소]
  - [서브모듈](https://github.com/gmyou/progit)
 
 ## 서브모듈 포함한 프로젝트 Clone
+
+
+## 서브모듈 포함한 프로젝트 작업
+### 서브모듈 업데이트하기
 * 서브모듈 디렉토리에서 <code>git petch</code> <code>git merge</code> 하기
 ```bash
 git submodule update --remote
 ```
 
-## 서브모듈 포함한 프로젝트 작업
-
-### 서브모듈 업데이트하기
 ### 서브모듈 관리하기
 ### 서브모듈 Merge하기
 
