@@ -24,6 +24,7 @@ git submodule update
 ## 서브모듈 포함한 프로젝트 작업
 ### 서브모듈 업데이트하기
 * 서브모듈 디렉토리에서 <code>git fetch</code> <code>git merge</code> 하기
+* **모든** 서브모듈 업데이트
 ```bash
 git submodule update --remote
 ```
@@ -152,14 +153,16 @@ $ git commit -m "Merge Tom's Changes" (5)
 
 ```bash
 $ git submodule foreach 'git stash'
-Entering 'CryptoLibrary'
-No local changes to save
-Entering 'DbConnector'
-Saved working directory and index state WIP on stable: 82d2ad3 Merge from origin/stable
-HEAD is now at 82d2ad3 Merge from origin/stable
+$ git submodule foreach 'git checkout -b featureA'
+$ git diff; git submodule foreach 'git diff'
 ```
 
 ### 유용한 Alias
+```bash
+$ git config alias.sdiff '!'"git diff && git submodule foreach 'git diff'"
+$ git config alias.spush 'push --recurse-submodules=on-demand'
+$ git config alias.supdate 'submodule update --remote --merge'
+```
 
 ## 서브모듈 사용할 때 주의할 점들
 
