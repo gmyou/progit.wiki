@@ -100,9 +100,65 @@ To https://github.com/chaconinc/MainProject
 ```
 
 ### 서브모듈 Merge하기
+1. SHA 해시 값을 명시하여 곧바로 Merge 할 수도 있고 
+2. 대상이 되는 커밋을 새로 브랜치로 하나 만들어 Merge 할 수도 있다
+
+>문제를 해결하기 위해 서브모듈 디렉토리로 이동해서 `git diff`에서 나온 두 번째 SHA를 브랜치로 만들고 직접 Merge 한다
+```bash
+$ cd DbConnector
+
+$ git rev-parse HEAD
+eb41d764bccf88be77aced643c13a7fa86714135
+
+$ git branch try-merge c771610
+(DbConnector) $ git merge try-merge
+Auto-merging src/main.c
+CONFLICT (content): Merge conflict in src/main.c
+Recorded preimage for 'src/main.c'
+Automatic merge failed; fix conflicts and then commit the result.
+```
+>실제 Merge 시 충돌이 일어났고 해결한 다음 커밋했다. 이후 Merge 한 서브모듈 결과로 메인 프로젝트를 업데이트한다.
+    1. 먼저 충돌을 해결했다
+    2. 그리고 메인 프로젝트로 돌아간다.
+    3. SHA-1를 다시 검사하고 (git diff)
+    4. 충돌 난 서브모듈을 해결한다. (git add)
+    5. Merge 결과를 커밋한다. (git commit)
+```bash
+$ vim src/main.c (1)
+$ git add src/main.c
+$ git commit -am 'merged our changes'
+Recorded resolution for 'src/main.c'.
+[master 9fd905e] merged our changes
+
+$ cd .. (2)
+$ git diff (3)
+diff --cc DbConnector
+index eb41d76,c771610..0000000
+--- a/DbConnector
++++ b/DbConnector
+@@@ -1,1 -1,1 +1,1 @@@
+- Subproject commit eb41d764bccf88be77aced643c13a7fa86714135
+ -Subproject commit c77161012afbbe1f58b5053316ead08f4b7e6d1d
+++Subproject commit 9fd905e5d7f45a0d4cbc43d1ee550f16a30e825a
+$ git add DbConnector (4)
+
+$ git commit -m "Merge Tom's Changes" (5)
+[master 10d2c60] Merge Tom's Changes
+```
+
 
 ## 서브모듈 팁
 ### 서브모듈 Foreach 여행
+
+```bash
+$ git submodule foreach 'git stash'
+Entering 'CryptoLibrary'
+No local changes to save
+Entering 'DbConnector'
+Saved working directory and index state WIP on stable: 82d2ad3 Merge from origin/stable
+HEAD is now at 82d2ad3 Merge from origin/stable
+```
+
 ### 유용한 Alias
 
 ## 서브모듈 사용할 때 주의할 점들
