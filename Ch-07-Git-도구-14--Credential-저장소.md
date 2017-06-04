@@ -133,3 +133,8 @@ host=mygithost
 username=bob
 password=s3cre7
 ```
+
+**사용법**
+```bash
+$ git config --global credential.helper 'read-only --file /mnt/shared/creds'
+```
