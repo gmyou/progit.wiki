@@ -174,15 +174,3 @@ $ git config alias.supdate 'submodule update --remote --merge'
 
 3. 서브모듈을 추가했던 브랜치로 Checkout 하면 서브모듈 디렉토리 CryptoLibrary`는 비어 있다. 간혹 `git submodule update 명령으로 서브모듈을 초기화하더라도 서브모듈 코드가 살아나지 않을 수 있다. 
 > 서브모듈 디렉토리로 이동해서 git checkout . 명령을 실행하면 서브모듈 코드가 나타난다. 서브모듈을 여러 개 사용하는 경우 submodule foreach 명령으로 한꺼번에 코드를 복구할 수 있다.
-
-# 7.12 Bundle
-
-# 7.13 Replace
-
-# 7.14 Credential 저장소
-
-## 뚜껑을 열어보면
-
-## 맞출 Credential 캐시
-
-# 7.15 요약
