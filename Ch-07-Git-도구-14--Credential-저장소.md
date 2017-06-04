@@ -25,7 +25,14 @@ $ git config --global credential.helper 'store --file ~/.my-credentials'
 
 ## 뚜껑을 열어보면
 
+*     get - 사용자 이름과 비밀번호를 요구하는 액션
+*     store - Helper에서 인증정보를 저장하는 액션
+*     erase - Helper에서 인증정보를 삭제하는 액션
 Git은 이 결과를 받아서 사용한다.
+
+
+
+
 
 > git-crediential 명령 대신 git-credential-store 명령을 직접 사용한다.
 
@@ -44,4 +51,4 @@ password=s3cre7
 ```
 
 
-## 맞출 Credential 캐시
+## 맞춤 Credential 캐시
