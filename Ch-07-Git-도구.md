@@ -1,7 +1,11 @@
 # 7.11 서브모듈
 
 ## 서브모듈 시작하기
-
+* 추가하기
+```bash
+git submodule add [주소]
+git push
+```
 * https://github.com/gmyou/progit/issues/4#issue-229259443
 * 초기화 & 업데이트
 ```bash
